@@ -6,7 +6,7 @@
 <!-- typing:start -->
 <p align="center">
   <a href="https://lonkodev.cl">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Menos+reuniones%2C+m%C3%A1s+commits;%3E+Hoy+ense%C3%B1o+lo+que+ayer+romp%C3%AD;%3E+Leer+la+documentaci%C3%B3n+tambi%C3%A9n+es+programar;%3E+rm+-rf+node_modules+%26%26+npm+install.+Fe." alt="Frases tech de LonkoDev" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Mientras+compila%2C+hago+contenido;%3E+La+IA+escribe%2C+t%C3%BA+entiendes.+Esa+es+la+pega.;%3E+Funciona+en+mi+m%C3%A1quina+%F0%9F%A4%B7;%3E+git+commit+-m+%27arreglado+%28creo%29%27" alt="Frases tech de LonkoDev" />
   </a>
 </p>
 <!-- typing:end -->
