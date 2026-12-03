@@ -6,7 +6,7 @@
 <!-- typing:start -->
 <p align="center">
   <a href="https://lonkodev.cl">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+La+IA+escribe%2C+t%C3%BA+entiendes.+Esa+es+la+pega.;%3E+Ctrl%2BZ%3A+el+mejor+amigo+del+dev;%3E+Refactor%3A+el+arte+de+cambiar+todo+sin+cambiar+nada;%3E+Si+no+hay+backup%2C+no+existe" alt="Frases tech de LonkoDev" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Refactor%3A+el+arte+de+cambiar+todo+sin+cambiar+nada;%3E+Un+README+bueno+vale+m%C3%A1s+que+mil+reuniones;%3E+Mientras+compila%2C+hago+contenido;%3E+Un+patr%C3%B3n+de+dise%C3%B1o+a+tiempo+ahorra+cien+parches" alt="Frases tech de LonkoDev" />
   </a>
 </p>
 <!-- typing:end -->
