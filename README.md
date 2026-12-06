@@ -6,7 +6,7 @@
 <!-- typing:start -->
 <p align="center">
   <a href="https://lonkodev.cl">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Cada+error+en+rojo+es+una+clase+gratis;%3E+Ctrl%2BZ%3A+el+mejor+amigo+del+dev;%3E+Refactor%3A+el+arte+de+cambiar+todo+sin+cambiar+nada;%3E+Los+bugs+no+se+arreglan%2C+se+migran" alt="Frases tech de LonkoDev" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+El+caf%C3%A9+es+una+dependencia+de+producci%C3%B3n+%E2%98%95;%3E+Cloud%2C+contenedores+y+cero+miedo;%3E+404%3A+motivaci%C3%B3n+no+encontrada+%28pero+igual+pusheo%29;%3E+Si+se+repite+3+veces%2C+se+automatiza" alt="Frases tech de LonkoDev" />
   </a>
 </p>
 <!-- typing:end -->
