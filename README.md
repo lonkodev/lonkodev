@@ -6,7 +6,7 @@
 <!-- typing:start -->
 <p align="center">
   <a href="https://lonkodev.cl">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+El+caf%C3%A9+es+una+dependencia+de+producci%C3%B3n+%E2%98%95;%3E+Funciona+en+mi+m%C3%A1quina+%F0%9F%A4%B7;%3E+Docker%3A+ahora+funciona+en+todas+las+m%C3%A1quinas;%3E+SQL+%3E+Excel+con+40+pesta%C3%B1as" alt="Frases tech de LonkoDev" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Los+bugs+no+se+arreglan%2C+se+migran;%3E+Cloud%2C+contenedores+y+cero+miedo;%3E+Automatizo+cosas+para+no+hacerlas+dos+veces;%3E+Del+aula+a+producci%C3%B3n+%F0%9F%87%A8%F0%9F%87%B1" alt="Frases tech de LonkoDev" />
   </a>
 </p>
 <!-- typing:end -->
