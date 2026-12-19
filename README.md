@@ -6,7 +6,7 @@
 <!-- typing:start -->
 <p align="center">
   <a href="https://lonkodev.cl">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Leer+la+documentaci%C3%B3n+tambi%C3%A9n+es+programar;%3E+Docker%3A+ahora+funciona+en+todas+las+m%C3%A1quinas;%3E+Hoy+ense%C3%B1o+lo+que+ayer+romp%C3%AD;%3E+Menos+reuniones%2C+m%C3%A1s+commits" alt="Frases tech de LonkoDev" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Cada+error+en+rojo+es+una+clase+gratis;%3E+rm+-rf+node_modules+%26%26+npm+install.+Fe.;%3E+Nombra+bien+tus+variables%2C+tu+yo+del+futuro+te+lo+agradece;%3E+La+seguridad+no+es+un+feature%2C+es+la+base" alt="Frases tech de LonkoDev" />
   </a>
 </p>
 <!-- typing:end -->
