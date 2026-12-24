@@ -6,7 +6,7 @@
 <!-- typing:start -->
 <p align="center">
   <a href="https://lonkodev.cl">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Del+aula+a+producci%C3%B3n+%F0%9F%87%A8%F0%9F%87%B1;%3E+Si+no+hay+backup%2C+no+existe;%3E+La+nube+es+el+computador+de+otro;%3E+Las+APIs+tambi%C3%A9n+tienen+sentimientos" alt="Frases tech de LonkoDev" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Del+aula+a+producci%C3%B3n+%F0%9F%87%A8%F0%9F%87%B1;%3E+404%3A+motivaci%C3%B3n+no+encontrada+%28pero+igual+pusheo%29;%3E+La+IA+escribe%2C+t%C3%BA+entiendes.+Esa+es+la+pega.;%3E+SQL+%3E+Excel+con+40+pesta%C3%B1as" alt="Frases tech de LonkoDev" />
   </a>
 </p>
 <!-- typing:end -->
