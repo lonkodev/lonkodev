@@ -6,7 +6,7 @@
 <!-- typing:start -->
 <p align="center">
   <a href="https://lonkodev.cl">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Leer+la+documentaci%C3%B3n+tambi%C3%A9n+es+programar;%3E+404%3A+motivaci%C3%B3n+no+encontrada+%28pero+igual+pusheo%29;%3E+99+bugs+en+el+c%C3%B3digo...+arreglas+uno...+127+bugs;%3E+El+caf%C3%A9+es+una+dependencia+de+producci%C3%B3n+%E2%98%95" alt="Frases tech de LonkoDev" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Primero+que+funcione%2C+despu%C3%A9s+que+sea+bonito;%3E+rm+-rf+node_modules+%26%26+npm+install.+Fe.;%3E+Las+APIs+tambi%C3%A9n+tienen+sentimientos;%3E+El+caf%C3%A9+es+una+dependencia+de+producci%C3%B3n+%E2%98%95" alt="Frases tech de LonkoDev" />
   </a>
 </p>
 <!-- typing:end -->
