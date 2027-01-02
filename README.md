@@ -6,7 +6,7 @@
 <!-- typing:start -->
 <p align="center">
   <a href="https://lonkodev.cl">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+Git+no+muerde%2C+el+merge+s%C3%AD;%3E+Un+deploy+un+viernes+es+valent%C3%ADa;%3E+Docker%3A+ahora+funciona+en+todas+las+m%C3%A1quinas;%3E+Un+README+bueno+vale+m%C3%A1s+que+mil+reuniones" alt="Frases tech de LonkoDev" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F1882D&center=true&vCenter=true&width=720&lines=%3E+El+caf%C3%A9+es+una+dependencia+de+producci%C3%B3n+%E2%98%95;%3E+Si+se+repite+3+veces%2C+se+automatiza;%3E+Cloud%2C+contenedores+y+cero+miedo;%3E+Los+bugs+no+se+arreglan%2C+se+migran" alt="Frases tech de LonkoDev" />
   </a>
 </p>
 <!-- typing:end -->
